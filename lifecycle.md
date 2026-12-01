@@ -2,7 +2,7 @@ Phase                              |        Main activity for the canteen system
                                    |                                                                       |
 Requirements specification         |        Identify and gather the requirements of students,              |     Requirements Specification Document.
                                    |        canteen staff, and the manager. Determine what features        |
-                                   |        the website needs, such as placing orders before 10:00 AM,     |
+                                   |       the website needs, such as placing orders before 10:00 AM,      |
                                    |        scheduling pickups, and viewing daily sales.                   |
                                    |                                                                       |
 Design                             |        Plan the website's layout, database structure,                 |     Website Wireframe and Database Design.
